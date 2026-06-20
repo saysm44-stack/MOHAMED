@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CONSTRUCTO AI ERP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css?v=20260620-marketplace-fix" />
+  </head>
+  <body>
+    <div id="app">
+      <main class="app-loading" aria-label="Loading application">
+        <div class="loading-sidebar">
+          <span class="loading-logo"></span>
+          <span class="loading-line is-wide"></span>
+          <span class="loading-line"></span>
+          <span class="loading-line"></span>
+          <span class="loading-line"></span>
+        </div>
+        <div class="loading-main">
+          <span class="loading-line loading-title"></span>
+          <img class="loading-construction-animation construction-animation" src="/assets/animations/loading-truck.svg" alt="" />
+          <div class="loading-metrics">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <span class="loading-panel"></span>
+        </div>
+      </main>
+    </div>
+    <script>
+      window.__FIREBASE_CONFIG__ = {
+        apiKey: "AIzaSyCkyFJr_G0a5aV-R3XtMTfLMROT1lIy7j8",
+        authDomain: "saasmo1.firebaseapp.com",
+        projectId: "saasmo1",
+        databaseURL: "",
+        storageBucket: "saasmo1.firebasestorage.app",
+        messagingSenderId: "658626989554",
+        appId: "1:658626989554:web:cecea1988d6c36839a6f6b",
+        measurementId: "G-Y807TP3031"
+      };
+      window.__CONSTRUCTO_AI_API_URL__ = "/api/ai/chat";
+      const stateBridgeTarget = new URLSearchParams(location.search).get("constructoStateBridge");
+      if (stateBridgeTarget && window.parent !== window) {
+        window.parent.postMessage({
+          type: "constructo-state-bridge",
+          payload: localStorage.getItem("constructo-ai-erp-state-v1")
+        }, stateBridgeTarget);
+      } else if (false && location.protocol === "file:") {
+        document.documentElement.dir = "rtl";
+        document.querySelector("#app").innerHTML = `
+          <main style="min-height:100vh;display:grid;place-items:center;padding:24px;background:#eef2f5;font-family:'Segoe UI',Tahoma,sans-serif">
+            <section style="max-width:620px;background:#fff;border:1px solid #d9e1ea;border-radius:8px;padding:28px;box-shadow:0 18px 40px rgba(22,34,51,.09);text-align:center">
+              <h1 style="margin:0 0 12px;color:#17212b">طريقة تشغيل التطبيق</h1>
+              <p style="margin:0;color:#64748b;line-height:1.9">لا تفتح ملف index.html مباشرة. ارجع إلى المجلد الرئيسي وشغّل الملف:</p>
+              <strong style="display:block;margin:18px 0;padding:14px;background:#edf8f6;color:#0f766e;border-radius:8px;font-size:20px" dir="ltr">CONSTRUCTO-AI-ERP.exe</strong>
+              <p style="margin:0;color:#64748b">سيتم فتح التطبيق تلقائيًا في المتصفح.</p>
+            </section>
+          </main>`;
+      } else {
+        const loadScript = (source, required = true) => new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = source;
+          script.onload = resolve;
+          script.onerror = () => required ? reject(new Error(`Failed to load ${source}`)) : resolve();
+          document.body.appendChild(script);
+        });
+        Promise.resolve()
+          .then(() => loadScript("https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js", false))
+          .then(() => loadScript("https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js", false))
+          .then(() => loadScript("https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js", false))
+          .then(() => loadScript("https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js", false))
+          .then(() => loadScript("https://www.gstatic.com/firebasejs/10.12.5/firebase-storage-compat.js", false))
+          .then(() => loadScript("https://www.gstatic.com/firebasejs/10.12.5/firebase-functions-compat.js", false))
+          .then(() => loadScript("/firebase-config.js?v=20260620-marketplace-fix"))
+          .then(() => loadScript("/firebase-service.js?v=20260620-marketplace-fix"))
+          .then(() => loadScript("/ai-config.js?v=20260620-marketplace-fix"))
+          .then(() => loadScript("/app.js?v=20260620-marketplace-fix"))
+          .catch((error) => {
+          console.error("Application startup failed", error);
+          document.querySelector("#app").innerHTML = "<p style='padding:24px;font-family:sans-serif'>تعذر تحميل التطبيق. تحقق من اتصال الإنترنت ثم أعد المحاولة.</p>";
+        });
+      }
+    </script>
+  </body>
+</html>

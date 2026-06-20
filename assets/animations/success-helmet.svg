@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="Success helmet">
+  <style>.helmet{animation:pop 1.6s ease-in-out infinite}.check{stroke-dasharray:40;animation:draw 1.6s ease-in-out infinite}@keyframes pop{50%{transform:translateY(-4px)}}@keyframes draw{0%{stroke-dashoffset:40}55%,100%{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <g class="helmet"><path d="M22 55a38 38 0 0 1 76 0Z" fill="#f5b82e"/><path d="M57 18v37" stroke="#d98c10" stroke-width="8"/><rect x="14" y="52" width="92" height="12" rx="6" fill="#d98c10"/></g>
+  <path class="check" d="m42 72 10 9 25-24" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

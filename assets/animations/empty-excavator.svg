@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Excavator">
+  <style>
+    .boom{transform-origin:158px 104px;animation:dig 3.2s ease-in-out infinite}.dust{animation:dust 3.2s ease-in-out infinite}
+    @keyframes dig{50%{transform:rotate(8deg)}}@keyframes dust{0%,40%,100%{opacity:0;transform:translateY(0)}60%{opacity:.7;transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="320" height="190" rx="14" fill="#f8fafc"/>
+  <path d="M20 158h280" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="73" y="129" width="126" height="28" rx="14" fill="#334155"/><circle cx="98" cy="143" r="9" fill="#94a3b8"/><circle cx="174" cy="143" r="9" fill="#94a3b8"/>
+  <path d="M104 78h73l22 51H91Z" fill="#f5b82e"/><path d="M123 86h40l15 30h-61Z" fill="#dbeafe"/><circle cx="125" cy="129" r="16" fill="#2563eb"/>
+  <g class="boom"><path d="M158 104 225 55l39 63" fill="none" stroke="#f5b82e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="m255 110 35 18-44 12Z" fill="#d98c10"/></g>
+  <g class="dust" fill="#94a3b8"><circle cx="270" cy="147" r="5"/><circle cx="288" cy="151" r="3"/><circle cx="254" cy="153" r="4"/></g>
+</svg>

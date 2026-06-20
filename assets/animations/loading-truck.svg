@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" role="img" aria-label="Loading construction truck">
+  <style>
+    .truck{animation:drive 2.4s ease-in-out infinite}.wheel{transform-box:fill-box;transform-origin:center;animation:spin 1s linear infinite}
+    @keyframes drive{0%,100%{transform:translateX(-12px)}50%{transform:translateX(12px)}}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <path d="M16 106h328" stroke="#bfdbfe" stroke-width="4" stroke-linecap="round"/>
+  <g class="truck">
+    <path d="M74 44h142v54H74Z" fill="#2563eb"/><path d="M216 59h48l34 25v14h-82Z" fill="#1e3a8a"/><path d="M236 65h24l20 16h-44Z" fill="#dbeafe"/>
+    <path d="m83 42 28-25h105v25Z" fill="#f5b82e"/><circle class="wheel" cx="115" cy="101" r="17" fill="#334155"/><circle cx="115" cy="101" r="7" fill="#cbd5e1"/><circle class="wheel" cx="259" cy="101" r="17" fill="#334155"/><circle cx="259" cy="101" r="7" fill="#cbd5e1"/>
+  </g>
+</svg>

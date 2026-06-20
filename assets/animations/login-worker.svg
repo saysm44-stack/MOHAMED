@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="Construction worker">
+  <style>
+    .bob{animation:bob 2.8s ease-in-out infinite}.arm{transform-origin:185px 112px;animation:arm 1.8s ease-in-out infinite}.spark{animation:spark 1.4s ease-in-out infinite}.spark:nth-child(2){animation-delay:.3s}.spark:nth-child(3){animation-delay:.6s}
+    @keyframes bob{50%{transform:translateY(-4px)}}@keyframes arm{50%{transform:rotate(-8deg)}}@keyframes spark{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="360" height="220" rx="18" fill="#eff6ff"/>
+  <path d="M20 180h320" stroke="#bfdbfe" stroke-width="3"/>
+  <g fill="#2563eb" opacity=".12"><rect x="25" y="78" width="62" height="102"/><rect x="96" y="48" width="52" height="132"/><rect x="270" y="96" width="62" height="84"/></g>
+  <g class="bob">
+    <circle cx="176" cy="72" r="24" fill="#f2c7a5"/>
+    <path d="M148 70a28 28 0 0 1 56 0h-56Z" fill="#f5b82e"/><rect x="145" y="68" width="62" height="8" rx="4" fill="#d98c10"/>
+    <path d="M151 103q25-18 50 0l12 66h-75Z" fill="#2563eb"/>
+    <path d="M158 111h36v44h-36Z" fill="#f5b82e" opacity=".8"/>
+    <path d="m151 168-8 34M197 168l10 34" stroke="#1e3a8a" stroke-width="12" stroke-linecap="round"/>
+    <g class="arm"><path d="m198 112 40 28" stroke="#f2c7a5" stroke-width="12" stroke-linecap="round"/><path d="m230 133 26-19" stroke="#334155" stroke-width="6" stroke-linecap="round"/></g>
+  </g>
+  <g fill="#f5b82e" transform="translate(263 103)"><circle class="spark" cx="0" cy="0" r="4"/><circle class="spark" cx="18" cy="-13" r="3"/><circle class="spark" cx="21" cy="11" r="3"/></g>
+</svg>
